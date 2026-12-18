@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 460" font-family="system-ui,sans-serif">
+<rect width="960" height="460" fill="#02141c"/>
+<text x="40" y="48" font-size="26" font-weight="700" fill="#f8fafc">ARA 2060 — Food futures shelves (kg/yr)</text>
+<text x="40" y="84" font-size="16" fill="#e2e8f0">Mushroom Cellar · score 64.8 · protein 402 kg</text>
+<rect x="40" y="94" width="880" height="24" rx="8" fill="rgba(255,255,255,0.08)"/>
+<rect x="40" y="94" width="345.9" height="24" rx="8" fill="#22d3ee"/>
+<circle cx="64" cy="106" r="7" fill="#4ade80"/>
+<circle cx="90" cy="106" r="7" fill="#4ade80"/>
+<circle cx="116" cy="106" r="7" fill="#4ade80"/>
+<circle cx="142" cy="106" r="7" fill="#4ade80"/>
+<circle cx="168" cy="106" r="7" fill="#4ade80"/>
+<circle cx="194" cy="106" r="7" fill="#4ade80"/>
+<text x="40" y="152" font-size="16" fill="#e2e8f0">Bean Protein Rack · score 63.7 · protein 2205 kg</text>
+<rect x="40" y="162" width="880" height="24" rx="8" fill="rgba(255,255,255,0.08)"/>
+<rect x="40" y="162" width="280.3" height="24" rx="8" fill="#22d3ee"/>
+<circle cx="64" cy="174" r="7" fill="#4ade80"/>
+<circle cx="90" cy="174" r="7" fill="#4ade80"/>
+<circle cx="116" cy="174" r="7" fill="#4ade80"/>
+<circle cx="142" cy="174" r="7" fill="#4ade80"/>
+<circle cx="168" cy="174" r="7" fill="#4ade80"/>
+<text x="40" y="220" font-size="16" fill="#e2e8f0">Leafy Greens Tower · score 62.4 · protein 676 kg</text>
+<rect x="40" y="230" width="880" height="24" rx="8" fill="rgba(255,255,255,0.08)"/>
+<rect x="40" y="230" width="820.0" height="24" rx="8" fill="#22d3ee"/>
+<circle cx="64" cy="242" r="7" fill="#4ade80"/>
+<circle cx="90" cy="242" r="7" fill="#4ade80"/>
+<circle cx="116" cy="242" r="7" fill="#4ade80"/>
+<circle cx="142" cy="242" r="7" fill="#4ade80"/>
+<circle cx="168" cy="242" r="7" fill="#4ade80"/>
+<circle cx="194" cy="242" r="7" fill="#4ade80"/>
+<circle cx="220" cy="242" r="7" fill="#4ade80"/>
+<circle cx="246" cy="242" r="7" fill="#4ade80"/>
+<text x="40" y="288" font-size="16" fill="#e2e8f0">Tomato Shelf · score 61.8 · protein 202 kg</text>
+<rect x="40" y="298" width="880" height="24" rx="8" fill="rgba(255,255,255,0.08)"/>
+<rect x="40" y="298" width="597.9" height="24" rx="8" fill="#22d3ee"/>
+<circle cx="64" cy="310" r="7" fill="#4ade80"/>
+<circle cx="90" cy="310" r="7" fill="#4ade80"/>
+<circle cx="116" cy="310" r="7" fill="#4ade80"/>
+<circle cx="142" cy="310" r="7" fill="#4ade80"/>
+<text x="40" y="356" font-size="16" fill="#e2e8f0">Algae Panel Wall · score 61.3 · protein 1361 kg</text>
+<rect x="40" y="366" width="880" height="24" rx="8" fill="rgba(255,255,255,0.08)"/>
+<rect x="40" y="366" width="86.5" height="24" rx="8" fill="#22d3ee"/>
+<circle cx="64" cy="378" r="7" fill="#4ade80"/>
+<circle cx="90" cy="378" r="7" fill="#4ade80"/>
+<circle cx="116" cy="378" r="7" fill="#4ade80"/>
+</svg>
