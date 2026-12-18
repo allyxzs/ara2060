@@ -1,0 +1,49 @@
+{
+  "systems": [
+    {
+      "name": "Leafy Greens Tower",
+      "area_m2": 120,
+      "layers": 8,
+      "yield_kg_m2_year": 32,
+      "water_l_per_kg": 12,
+      "energy_kwh_per_kg": 6.5,
+      "protein_g_per_kg": 22
+    },
+    {
+      "name": "Tomato Shelf",
+      "area_m2": 200,
+      "layers": 4,
+      "yield_kg_m2_year": 28,
+      "water_l_per_kg": 35,
+      "energy_kwh_per_kg": 4.2,
+      "protein_g_per_kg": 9
+    },
+    {
+      "name": "Mushroom Cellar",
+      "area_m2": 90,
+      "layers": 6,
+      "yield_kg_m2_year": 24,
+      "water_l_per_kg": 18,
+      "energy_kwh_per_kg": 2.8,
+      "protein_g_per_kg": 31
+    },
+    {
+      "name": "Bean Protein Rack",
+      "area_m2": 150,
+      "layers": 5,
+      "yield_kg_m2_year": 14,
+      "water_l_per_kg": 55,
+      "energy_kwh_per_kg": 3.6,
+      "protein_g_per_kg": 210
+    },
+    {
+      "name": "Algae Panel Wall",
+      "area_m2": 60,
+      "layers": 3,
+      "yield_kg_m2_year": 18,
+      "water_l_per_kg": 8,
+      "energy_kwh_per_kg": 7.5,
+      "protein_g_per_kg": 420
+    }
+  ]
+}
